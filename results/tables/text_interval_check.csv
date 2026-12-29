@@ -1,0 +1,4 @@
+states,known_ratio,share_of_intervals_with_known_value,datasets
+inactive-medium,1.1,0.93,100
+inactive-high,1.33,0.93,100
+low-high,1.05,1.0,100

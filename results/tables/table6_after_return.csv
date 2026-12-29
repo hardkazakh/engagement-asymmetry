@@ -1,0 +1,49 @@
+sample,outcome,predictor,difference_points,lo,hi
+All breaks,Active weeks among the next four (%),"Return to medium, not low",5.281496283823425,4.808665167587602,5.709120418064685
+All breaks,Active weeks among the next four (%),"Return to high, not low",9.567817515088878,8.982925568914805,10.096099346284511
+All breaks,Active weeks among the next four (%),Active days doubled,6.735244728302543,6.491015734780241,6.995564628097027
+All breaks,Active weeks among the next four (%),Clicks per active day doubled,0.8756401875982409,0.7633723447032915,1.010489669873299
+All breaks,Active weeks among the next four (%),"Active days, one SD more",5.103704335449011,4.918637181490368,5.30096454718278
+All breaks,Active weeks among the next four (%),"Clicks per active day, one SD more",1.55653243383442,1.35696582963144,1.7962400167202992
+All breaks,Active in the next week (%),"Return to medium, not low",6.70536039981764,5.9855734302984285,7.438356769251482
+All breaks,Active in the next week (%),"Return to high, not low",11.1034268103605,10.294909726700865,11.941508446709102
+All breaks,Active in the next week (%),Active days doubled,8.20164832970316,7.8209783708566505,8.573120544120222
+All breaks,Active in the next week (%),Clicks per active day doubled,1.145629064948113,0.9407891218421618,1.3417236233441405
+All breaks,Active in the next week (%),"Active days, one SD more",6.2148874802183505,5.926430713209384,6.4963745571840406
+All breaks,Active in the next week (%),"Clicks per active day, one SD more",2.036462946756932,1.6723407654032705,2.385039387816709
+All breaks,Passed the course (%),"Return to medium, not low",7.602319278563926,6.766437568934932,8.294109118551358
+All breaks,Passed the course (%),"Return to high, not low",12.095532186228713,11.022783197195025,12.98420445692519
+All breaks,Passed the course (%),Active days doubled,6.085987384491298,5.59697524187277,6.5167707346050605
+All breaks,Passed the course (%),Clicks per active day doubled,1.8549876985321074,1.63791885007804,2.038951804556978
+All breaks,Passed the course (%),"Active days, one SD more",4.611722580649914,4.241168355369661,4.938153310386571
+All breaks,Passed the course (%),"Clicks per active day, one SD more",3.2974143466951187,2.91155414089454,3.6244277726942755
+All breaks,Withdrew later (%),"Return to medium, not low",-2.6475870852279355,-3.1703708426177744,-2.24764423288904
+All breaks,Withdrew later (%),"Return to high, not low",-4.016802057234823,-4.707093682767347,-3.381307767963048
+All breaks,Withdrew later (%),Active days doubled,-2.11933436562603,-2.4069238190595,-1.8402503454426749
+All breaks,Withdrew later (%),Clicks per active day doubled,-0.6509830698641637,-0.8022330190422792,-0.5198681945379408
+All breaks,Withdrew later (%),"Active days, one SD more",-1.6059484735067042,-1.8238724836247195,-1.394469547168845
+All breaks,Withdrew later (%),"Clicks per active day, one SD more",-1.1571833687761734,-1.4260443174237039,-0.924114399473561
+First break of each enrolment,Active weeks among the next four (%),"Return to medium, not low",7.230593819816006,6.3639409969622225,7.899282541216521
+First break of each enrolment,Active weeks among the next four (%),"Return to high, not low",12.954692037883927,11.944465146135206,14.131438091503963
+First break of each enrolment,Active weeks among the next four (%),Active days doubled,7.780151266653784,7.283806452630146,8.296735127495145
+First break of each enrolment,Active weeks among the next four (%),Clicks per active day doubled,1.3240841945194783,1.0891750507949864,1.5481739003340689
+First break of each enrolment,Active weeks among the next four (%),"Active days, one SD more",5.895493534663141,5.519382898539644,6.286940526800179
+First break of each enrolment,Active weeks among the next four (%),"Clicks per active day, one SD more",2.353683651213974,1.9361106498945158,2.7520240884493266
+First break of each enrolment,Active in the next week (%),"Return to medium, not low",8.297494093476685,6.8919997603426975,9.402855672117795
+First break of each enrolment,Active in the next week (%),"Return to high, not low",13.945683522664325,12.42496852363577,15.439081623433
+First break of each enrolment,Active in the next week (%),Active days doubled,8.615703531655207,7.990919347502404,9.347657593504875
+First break of each enrolment,Active in the next week (%),Clicks per active day doubled,1.5275692778960848,1.140735536454871,1.8520098492476518
+First break of each enrolment,Active in the next week (%),"Active days, one SD more",6.528642275267014,6.055205321153066,7.083288360080467
+First break of each enrolment,Active in the next week (%),"Clicks per active day, one SD more",2.7153974425211365,2.0277642415985175,3.29212094072594
+First break of each enrolment,Passed the course (%),"Return to medium, not low",8.302185683818482,6.6735652478875656,9.715637462177677
+First break of each enrolment,Passed the course (%),"Return to high, not low",13.30597440165013,11.338997016143571,14.965893051682754
+First break of each enrolment,Passed the course (%),Active days doubled,7.305874927687374,6.359026649404288,8.212974795578235
+First break of each enrolment,Passed the course (%),Clicks per active day doubled,1.7674357217529229,1.2950037313160836,2.1583432187600144
+First break of each enrolment,Passed the course (%),"Active days, one SD more",5.536105523532371,4.818621028488059,6.223470231898044
+First break of each enrolment,Passed the course (%),"Clicks per active day, one SD more",3.1417825090583156,2.3019904045949686,3.8366571919909545
+First break of each enrolment,Withdrew later (%),"Return to medium, not low",-3.8597374482356566,-5.066726177849263,-2.669850956995959
+First break of each enrolment,Withdrew later (%),"Return to high, not low",-6.024590815745411,-7.647487116506075,-4.723399593242685
+First break of each enrolment,Withdrew later (%),Active days doubled,-2.8435383733927244,-3.54153546219283,-2.2785266049025252
+First break of each enrolment,Withdrew later (%),Clicks per active day doubled,-0.9404265771281539,-1.2962785039068103,-0.6070824513854631
+First break of each enrolment,Withdrew later (%),"Active days, one SD more",-2.1547218712515877,-2.683636693495733,-1.7265781097775386
+First break of each enrolment,Withdrew later (%),"Clicks per active day, one SD more",-1.6716963082225018,-2.3042564322530406,-1.079145908303402
